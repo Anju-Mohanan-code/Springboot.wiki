@@ -8,14 +8,17 @@
 
 Note: note down the java installed directory path
 
+**Step 2: Chcke the gradle configurations**
+<img width="1585" alt="Screenshot 2025-02-13 at 8 21 49 PM" src="https://github.com/user-attachments/assets/4dac7677-9a8f-453b-83f9-99642048435b" />
 
-**Step 2 : edit gradlew file in the selected portions as per your java installed path, use forward slash only to seperate the folders**
+
+**Step 3 : edit gradlew file in the selected portions as per your java installed path, use forward slash only to seperate the folders**
 
 <img width="1129" alt="Screenshot 2025-02-13 at 8 24 12 PM" src="https://github.com/user-attachments/assets/7057db38-52c1-450a-80e3-49006d72f55b" />
 <img width="1530" alt="Screenshot 2025-02-13 at 8 27 38 PM" src="https://github.com/user-attachments/assets/1d7c66c5-97fd-46a9-9531-8542aa635738" />
 
 
-**Step 3: edit gradlew.bat file, use forward slash only to seperate the folders**
+**Step 4: edit gradlew.bat file, use forward slash only to seperate the folders**
 
 <img width="1172" alt="Screenshot 2025-02-13 at 8 28 14 PM" src="https://github.com/user-attachments/assets/ec05f2cf-2d41-448d-90b9-05ab36d362db" />
 <img width="1480" alt="Screenshot 2025-02-13 at 8 30 51 PM" src="https://github.com/user-attachments/assets/36c4565b-91e2-4e70-91f0-8b4221e2bd5a" />
@@ -23,5 +26,6 @@ Note: note down the java installed directory path
 
 
 
-Step 4: build the project
+**Step 5: build the project**
+
 <img width="1607" alt="Screenshot 2025-02-13 at 8 31 30 PM" src="https://github.com/user-attachments/assets/c2b3219c-7105-408d-9fe6-eae3348d5495" />
