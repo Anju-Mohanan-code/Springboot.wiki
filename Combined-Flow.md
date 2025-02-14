@@ -1,20 +1,21 @@
 It wil iterate the loop atleast 3 times
 here is the mock for that
 
- ` val asnDetailListFlow = flow {`
-            `emit(DataState.loading<ASNDetailList>())`
-            `delay(10)`
-            `emit(DataState.loading<ASNDetailList>())`
-            `delay(10)`
-            `emit(DataState.success(asnDetailList))`
-        `}`
-        `val ilpnflow = flow {`
-            `emit(DataState.loading<String>())`
-            `delay(10)`
-            `emit(DataState.success("0"))`
-            `delay(10)`
-            `emit(DataState.success("0"))`
-        `}`
+`  val asnDetailListFlow = flow {
+            emit(DataState.loading<ASNDetailList>())
+            delay(10)
+            emit(DataState.loading<ASNDetailList>())
+            delay(10)
+            emit(DataState.success(asnDetailList))
+        }
+        val ilpnflow = flow {
+            emit(DataState.loading<String>())
+            delay(10)
+            emit(DataState.success("0"))
+            delay(10)
+            emit(DataState.success("0"))
+        }`
+
 * combined flow always execute in pairs
 * 1st time : It will be in loading status 
 * 2nd time : 1st will be completing . i.e, loading data and the 2nd one is not yet started
