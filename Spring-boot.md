@@ -1,4 +1,4 @@
-**Setting up Java home **
+**Setting up Java home in windows **
 
 **Step 1: go to Project Setting s and make sure all the parameters are correctly  configured**
 
