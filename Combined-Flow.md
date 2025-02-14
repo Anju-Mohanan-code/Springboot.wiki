@@ -16,7 +16,7 @@ here is the mock for that
         `}`
 combined flow always execute in pairs
 1st time : It will be in loading status 
-2nd time : 1st will be completing . i.e, loading data and the 2nd one is not yeatstaarted
+2nd time : 1st will be completing . i.e, loading data and the 2nd one is not yet started
 3rd time . 1st one is completed and the second once is loading data.
 
 <img width="1243" alt="Screenshot 2025-02-14 at 3 36 45 PM" src="https://github.com/user-attachments/assets/6232ceac-713e-453c-be23-792681da15ba" />
