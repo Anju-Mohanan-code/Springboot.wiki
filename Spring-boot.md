@@ -14,8 +14,6 @@ Note: note down the java installed directory path
 
 **Step 3: edit gradlew.bat file, use forward slash only to seperate the folders**
 <img width="1172" alt="Screenshot 2025-02-13 at 8 28 14 PM" src="https://github.com/user-attachments/assets/ec05f2cf-2d41-448d-90b9-05ab36d362db" />
-<img width="1363" alt="Screenshot 2025-02-13 at 8 28 51 PM" src="https://github.com/user-attachments/assets/655f722a-8d29-478b-abeb-c7984ad374e2" />
-<img width="1423" alt="Screenshot 2025-02-13 at 8 29 30 PM" src="https://github.com/user-attachments/assets/35b14f52-4567-4f52-b758-39d9cc7c555b" />
 <img width="1181" alt="Screenshot 2025-02-13 at 8 30 20 PM" src="https://github.com/user-attachments/assets/fda81ee0-5bd3-4c9c-b870-7dd5f3a291a1" />
 <img width="1480" alt="Screenshot 2025-02-13 at 8 30 51 PM" src="https://github.com/user-attachments/assets/36c4565b-91e2-4e70-91f0-8b4221e2bd5a" />
 
