@@ -1,11 +1,8 @@
 **Setting up Java home **
 
 **Step 1: go to Project Setting s and make sure all the parameters are correctly  configured**
-* <img width="1728" alt="project" src="https://github.com/user-attachments/assets/bfdc5448-4268-4691-9f48-efb007338266" />
-* 
-![image](https://github.com/user-attachments/assets/99f71822-f088-45ba-96d2-c4e92ac02679)
+<img width="1224" alt="project" src="https://github.com/user-attachments/assets/865581cf-fcd6-4a1b-8a4f-85ffd3f5248a" />
 
-![image](https://github.com/user-attachments/assets/526b6453-0111-4ae9-a18e-cd8c50e2b6e6)
 
 Note: note down the java installed directory path
 
