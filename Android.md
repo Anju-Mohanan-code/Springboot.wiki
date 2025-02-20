@@ -26,7 +26,7 @@ here is the mock for that
 <img width="1243" alt="Screenshot 2025-02-14 at 3 36 45 PM" src="https://github.com/user-attachments/assets/6232ceac-713e-453c-be23-792681da15ba" />
 
 
-**# # ****Test Suspend Function**** **
+ # **Test Suspend Function**
 
 * you need to wrap your test code within the runTest block, which allows you to execute suspending functions directly inside your test and automatically handles any delays within the coroutine.
 * making your tests faster.
