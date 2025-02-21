@@ -55,8 +55,8 @@ In the above code, the state is not observable, even though Mutable state is Obs
 
 * To overcome above problem , we can use mutablestatelistOf
 
-` In viewmodel class``
-private val _elements = mutableStateListOf<Int>()`
+` In viewmodel class
+private val _elements = mutableStateListOf<Int>()
 val elements: List<Int> = _elements 
 `
 * The way State detects that an item changed is by comparing the previous instance of the value item to the new instance. Since you are reusing the same instance and merely changing its isChecked property, the old value and new value are identical so it doesn’t detect any change. For this reason, mutable classes are not suitable for using as the type for a State.
