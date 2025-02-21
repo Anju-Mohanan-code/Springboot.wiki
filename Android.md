@@ -46,20 +46,18 @@ here is the mock for that
 * mutable objects such as ArrayList, mutableLtOf() as state in compose will not give correct state data in your app 
 * mutable objects that are not observable, such as **Arraylist, mutable data class** cannot be observed by Compose to trigger recomposition when they change.
 * Instead of using mutable non-observable mutable objects, it is recommended to use State<List<T>> , immutable List()
-* 
-`In viewmodel class
+* `In viewmodel class
 private val _elements: MutableState<MutableList<Int>> = mutableStateOf(mutableListOf())
 val elements: State<List<Int>> = _elements 
 `
-In the above code, the state is not observable, eventhough Mutable state is Observable , inside that we are using **mutableList** which is not observable. 
+In the above code, the state is not observable, even though Mutable state is Observable , inside that we are using **mutableList** which is not observable. 
 
 * To overcome above problem , we can use mutablestatelistOf
 `In viewmodel class
 private val _elements = mutableStateListOf<Int>()
 val elements: List<Int> = _elements 
 `
-In this solution also we have some problem,
-The way State detects that an item changed is by comparing the previous instance of the value item to the new instance. Since you are reusing the same instance and merely changing its isChecked property, the old value and new value are identical so it doesn’t detect any change. For this reason, mutable classes are not suitable for using as the type for a State.
+* The way State detects that an item changed is by comparing the previous instance of the value item to the new instance. Since you are reusing the same instance and merely changing its isChecked property, the old value and new value are identical so it doesn’t detect any change. For this reason, mutable classes are not suitable for using as the type for a State.
 TO overcome this one we can update the value using **copy** keyword. such as , 
 `
 fun updateStatus(todo: Todo, checked: Boolean = false) {
