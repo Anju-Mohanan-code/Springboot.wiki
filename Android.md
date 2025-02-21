@@ -69,6 +69,6 @@ TO overcome this one we can update the value using **copy** keyword. such as,
     todoData[indexOfElement] = todo.copy(isChecked = checked)
  }`
 
-_Reference_ : https://stackoverflow.com/questions/77899680/mutablestatelistof-is-not-updating-it-value-on-changing-it
+_Reference : https://stackoverflow.com/questions/77899680/mutablestatelistof-is-not-updating-it-value-on-changing-it_
 
 
