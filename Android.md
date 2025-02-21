@@ -63,14 +63,11 @@ val elements: List<Int> = _elements
 TO overcome this one we can update the value using **copy** keyword. such as,
 
 
-`
-   fun updateStatus(todo: Todo, checked: Boolean = false) {
+`   fun updateStatus(todo: Todo, checked: Boolean = false) {
     val indexOfElement = todoData.indexOf(todo)
     if (indexOfElement == -1) return
     todoData[indexOfElement] = todo.copy(isChecked = checked)
- }
-
-`
+ }`
 
 
 
